@@ -14,6 +14,9 @@
 \usepackage{xcolor}
 \usepackage{hyperref}
 
+% Image package (for digital badge)
+\usepackage{graphicx}
+
 % Footnote and margin adjustment packages
 \usepackage{footnote}
 \usepackage{changepage}
@@ -105,7 +108,7 @@
 \begin{rSection}{Work experience}
 
     % Freelance experience entry
-    \begin{rSubsection}{Freelance Software Developer / Independent Projects}{2025 - Present}{Web Development \& Automation}{Remote}
+    \begin{rSubsection}{Freelance Software Developer / Independent Projects}{2025 - Present}{Software Development \& Automation}{Remote}
         \item Developed custom software solutions, scripts, and web applications for international and domestic clients via freelance platforms (Fiverr, Addlance).
         \item Managed the complete project lifecycle autonomously, from client requirements gathering to deployment and delivery.
     \end{rSubsection}
@@ -123,9 +126,10 @@
 %----------------------------------------------------------------------------------------
 
 \tableEnv{Technical skills}{
-    \entry{Programming Languages}{Python, JavaScript, TypeScript, Java, C, C++, Rust, SQL (SQLite, PostgreSQL, MariaDB), Bash, \LaTeX, HTML, CSS, Markdown}
+    \entry{Languages}{Python, JavaScript, TypeScript, Java, C, C++, Rust, SQL (SQLite, PostgreSQL, MariaDB), Bash, \LaTeX, HTML, CSS, Markdown}
     \entry{Frameworks \& Libraries}{Vue.js, Nuxt.js, Svelte.js, Astro.js, Flask.py, FastAPI.py, Express.js, Tauri.rs, eGUI.rs, PyTorch, TensorFlow, Selenium}
-    \entry{Tools \& Platforms}{VS Code, Qt Designer, Unity, Godot, Blender, Git, GitHub Desktop, NPM, Cloudflare (CDN, DB, serverless Workers)}
+    \entry{Cloud Platforms}{Cloudflare (CDN, DNS, R2, D1, serverless Workers, Durable Objects), GitHub, Netlify, Supabase, Replit}
+    \entry{Software \& Tools}{VS Code, Qt Designer, Unity, Godot, Blender, Git, GitHub Desktop}
 }
 
 %----------------------------------------------------------------------------------------
@@ -134,9 +138,10 @@
 
 \tableEnv{Language proficiencies}{
     \entry{Italian}{Native}
-    \entry{English}{Level B1 (Cambridge English Certification)}
+    \entry{English}{B2 Listening \& Reading (\link{https://openbadges.bestr.it/public/assertions/12-I-iJNQZu42PBBfhvQtw}{TAL -- UniPD}) \,|\, B1 Listening (Cambridge English)}
     \entry{French}{Level A2 (School proficiency)}
 }
+
 
 %----------------------------------------------------------------------------------------
 % Soft skills section
@@ -145,5 +150,20 @@
 \tableEnv{Soft skills}{
     \entry{Organizational Skills}{Active listening, clear communication, multi-task project management, and analytical problem-solving applied to automation.}
 }
+
+%----------------------------------------------------------------------------------------
+% Digital Badges section
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Digital Badges}
+    \begin{adjustwidth}{0.0in}{0.1in}
+        \href{https://openbadges.bestr.it/public/assertions/12-I-iJNQZu42PBBfhvQtw}{%
+            \includegraphics[height=2.7cm]{assets/tal_b2_badge.png}%
+        }
+        % To add more badges in the future, uncomment below:
+        % \hspace{1cm}
+        % \href{https://LINK-TO-BADGE}{\includegraphics[height=1.8cm]{assets/another_badge.png}}
+    \end{adjustwidth}
+\end{rSection}
 
 \end{document}

@@ -14,6 +14,9 @@
 \usepackage{xcolor}
 \usepackage{hyperref}
 
+% Image package (for digital badge)
+\usepackage{graphicx}
+
 % Footnote and margin adjustment packages
 \usepackage{footnote}
 \usepackage{changepage}
@@ -65,8 +68,8 @@
 \begin{document}
 
 \printPersonalInfo{
-  \personalInfo{\tag{Residence/domicile}\info{Campiglia dei Berici (VI), Italy}}
-  \personalInfo{\tag{E-mail}\info{contact@giuliotognetto.dev} \infoSeparator\tag{Telephone number}\info{+39 347 347 7917}}
+  \personalInfo{\tag{Residenza/domicilio}\info{Campiglia dei Berici (VI), Italia}}
+  \personalInfo{\tag{E-mail}\info{contact@giuliotognetto.dev} \infoSeparator\tag{Telefono}\info{+39 347 347 7917}}
   \personalInfo{\tag{GitHub}\info{\link{https://github.com/GiulioTognetto}{github.com/GiulioTognetto}}}
 }
 
@@ -74,7 +77,7 @@
 %   Profile section
 %----------------------------------------------------------------------------------------
 
-\begin{rSection}{About me}
+\begin{rSection}{Profilo}
     \begin{adjustwidth}{0.0in}{0.1in}
         Persona creativa e curiosa, orientata allo sviluppo software full-stack e all'innovazione tecnologica. Appassionato di programmazione e di soluzioni originali, unisco competenze tecniche e approccio pratico per realizzare progetti concreti.
     \end{adjustwidth}
@@ -84,7 +87,7 @@
 %   Education section
 %----------------------------------------------------------------------------------------
 
-\begin{rSection}{Education}
+\begin{rSection}{Istruzione}
 
     % Bachelor's degree entry
     \begin{rSubsectionNoBullet}{\bf Laurea Triennale in Scienze Informatiche}{Università degli Studi di Padova (UniPD)}{1° anno (In corso)}{2026 - Presente}
@@ -92,7 +95,7 @@
     \end{rSubsectionNoBullet}
 
     % High School diploma entry
-    \begin{rSubsectionNoBullet}{\bf Diploma ITI - Informatica e Telecomunicazioni}{IIS Euganeo - Este (PD)}{Quotazione: 86/100}{2021 - 2026}
+    \begin{rSubsectionNoBullet}{\bf Diploma ITI - Informatica e Telecomunicazioni}{IIS Euganeo - Este (PD)}{Voto: 86/100}{2021 - 2026}
         \italicitem{Specializzazione in Informatica e Telecomunicazioni}
     \end{rSubsectionNoBullet}
 
@@ -102,16 +105,16 @@
 %   Work experience section
 %----------------------------------------------------------------------------------------
 
-\begin{rSection}{Work experience}
+\begin{rSection}{Esperienze lavorative}
 
     % Freelance experience entry
-    \begin{rSubsection}{Sviluppatore Freelance / Progetti Indipendenti}{2025 - Presente}{Sviluppo Web e Automazione}{Remoto}
+    \begin{rSubsection}{Sviluppatore Freelance / Progetti Indipendenti}{2025 - Presente}{Sviluppo Software e Automazione}{Remoto}
         \item Sviluppo di soluzioni software custom, script e applicazioni web per clienti internazionali e nazionali tramite piattaforme di freelancing (Fiverr, Addlance).
         \item Gestione autonoma del ciclo di vita del progetto, dal requisito del cliente al deployment e consegna.
     \end{rSubsection}
 
     % First work experience entry
-    \begin{rSubsection}{Dev Code S.r.l.}{07/2025 - 21/07/2025}{PCTO: Programmazione Python per test del software}{Este (PD), Italy}
+    \begin{rSubsection}{Dev Code S.r.l.}{07/2025 - 21/07/2025}{FSL (Formazione Scuola-Lavoro): Programmazione Python per test del software}{Este (PD), Italia}
         \item Sviluppo di script in Python per l'automazione dei test del software aziendale.
         \item Collaborazione attiva con il team di sviluppo, applicando capacità di analisi, ascolto e lavoro di gruppo.
     \end{rSubsection}
@@ -122,28 +125,44 @@
 % Technical skills section
 %----------------------------------------------------------------------------------------
 
-\tableEnv{Technical skills}{
-    \entry{Programming Languages}{Python, JavaScript, TypeScript, Java, C, C++, Rust, SQL (SQLite, PostgreSQL, MariaDB), Bash, \LaTeX, HTML, CSS, Markdown}
-    \entry{Frameworks \& Libraries}{Vue.js, Nuxt.js, Svelte.js, Astro.js, Flask.py, FastAPI.py, Express.js, Tauri.rs, eGUI.rs, PyTorch, TensorFlow, Selenium}
-    \entry{Tools \& Platforms}{VS Code, Qt Designer, Unity, Godot, Blender, Git, GitHub Desktop, NPM, Cloudflare (CDN, DB, serverless Workers)}
+\tableEnv{Competenze tecniche}{
+    \entry{Linguaggi}{Python, JavaScript, TypeScript, Java, C, C++, Rust, SQL (SQLite, PostgreSQL, MariaDB), Bash, \LaTeX, HTML, CSS, Markdown}
+    \entry{Framework e librerie}{Vue.js, Nuxt.js, Svelte.js, Astro.js, Flask.py, FastAPI.py, Express.js, Tauri.rs, eGUI.rs, PyTorch, TensorFlow, Selenium}
+    \entry{Piattaforme cloud}{Cloudflare (CDN, DNS, R2, D1, serverless Workers, Durable Objects), GitHub, Netlify, Supabase, Replit}
+    \entry{Software e strumenti}{VS Code, Qt Designer, Unity, Godot, Blender, Git, GitHub Desktop}
 }
 
 %----------------------------------------------------------------------------------------
 % Language proficiencies section
 %----------------------------------------------------------------------------------------
 
-\tableEnv{Language proficiencies}{
-    \entry{Italian}{Madrelingua}
-    \entry{English}{Livello B1 (Certificazione Cambridge English)}
-    \entry{French}{Livello A2 (scolastico)}
+\tableEnv{Competenze linguistiche}{
+    \entry{Italiano}{Madrelingua}
+    \entry{Inglese}{B2 Listening e Reading (\link{https://openbadges.bestr.it/public/assertions/12-I-iJNQZu42PBBfhvQtw}{TAL -- UniPD}) \,|\, B1 Listening (Cambridge English)}
+    \entry{Francese}{Livello A2 (Scolastico)}
 }
 
 %----------------------------------------------------------------------------------------
 % Soft skills section
 %----------------------------------------------------------------------------------------
 
-\tableEnv{Soft skills}{
+\tableEnv{Competenze trasversali}{
     \entry{Competenze organizzative}{Ascolto attivo, comunicazione chiara, organizzazione del lavoro su più task e problem solving analitico applicato all'automazione.}
 }
+
+%----------------------------------------------------------------------------------------
+% Digital Badges section
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Badge digitali}
+    \begin{adjustwidth}{0.0in}{0.1in}
+        \href{https://openbadges.bestr.it/public/assertions/12-I-iJNQZu42PBBfhvQtw}{%
+            \includegraphics[height=2.7cm]{assets/tal_b2_badge.png}%
+        }
+        % Per aggiungere altri badge in futuro, togli il commento qui sotto:
+        % \hspace{1cm}
+        % \href{https://LINK-TO-BADGE}{\includegraphics[height=1.8cm]{assets/another_badge.png}}
+    \end{adjustwidth}
+\end{rSection}
 
 \end{document}
